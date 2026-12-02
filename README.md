@@ -28,6 +28,8 @@ Catálogo online da **Bueno Tec**, um negócio real de venda de artigos eletrôn
 ```
 index.html    página, estilos e toda a lógica do site
 produtos.js   lista de produtos (gerada pelo script Python)
+feed.csv      feed dos produtos para a Meta e o Google Merchant Center
+gera_feed.py  script Python que recria o feed.csv a partir do produtos.js
 img/          fotos dos produtos
 og.jpg        imagem do cartão de pré-visualização
 logo.png      logotipo
